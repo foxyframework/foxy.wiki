@@ -16,7 +16,7 @@ Deploy all your files to your server.
 
 ## Step 3: Settings  
 
-Open the configuration file and fill it at your needs, the first parameter 'sitename' is your server url or ip, if Foxy runs inside a folder include the folder name here, for example https://myserver.com/foxy  
+Open the configuration file (located in /classes/config.php) and fill it at your needs, the first parameter 'sitename' is your server url or ip, if Foxy runs inside a folder include the folder name here, for example https://myserver.com/foxy  
 
 Other mandatory parameters are the related to the database connection, the rest have a default values or not break the application if empty.
 
