@@ -1,12 +1,12 @@
 Maybe the first thing you want to do is edit the home page.  
 
-Foxy works in two ways, you can edit the homepage with your custom html editing the view located in views/home/tmpl/home.php or you can edit the config.json file in the root of this view (views/home/config.json).  
+Foxy works in two ways, you can edit the homepage with your custom html editing the view located in views/home/tmpl/home.php or you can associate some blocks to this page.  
 
-The second method needs more explanations, if you take a look at the config file you will see how it works, the page renders a jumbotron and a marketing blocks, this blocks are located in assets/blocks/ and this files has the same arguments that the config file.  
+The second method needs more explanations, if you take a look at the config file you will see how it works, the page renders a jumbotron and a marketing blocks, this blocks are located in /blocks and this files has its own configuration.  
 
-Create blocks that you need and use the key {argN) where N is a correlative number, the foxy core replace this arguments with the configuration settings and render the block in the view.  
+Enter to the admin area, click on the blocks section, in this table the jumbotron  and marketing blocks associated to the home page can be easily edited, click on the edit button and fill the form at your needs.
 
-This arguments can be translatables, if you need a more than one language in your site use strings starting with the word TRANSLATABLE_ for example if you try TRANSLATABLE_FOXY_MENU_HOME in the config.json file the application will search this string in the language files and will print the result.
+Feel free to delete or create aditional blocks and configure it.
 
-If you choose the first way using your own html and php to access data with functions Foxy has a lot of predefined methods that we will explain in further chapters.
+Foxy Framework comes with several predefined blocks but in further chapters we explain how to create new blocks.
 
