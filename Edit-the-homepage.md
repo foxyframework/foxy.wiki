@@ -1,4 +1,4 @@
-Maybe the first thing you want to do is edit the home page.  
+Maybe the first thing you want to do will be to edit the home page.  
 
 Foxy works in two ways, you can edit the homepage with your custom html editing the view located in views/home/tmpl/home.php or you can associate some blocks to this page.  
 
